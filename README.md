@@ -3,7 +3,12 @@
   <img src="assets/header-light.svg" width="100%" alt="Yevhenii Starychenko. Commerce guy who builds his own tools" />
 </picture>
 
-I work in commerce, and when something at work repeats, I build a tool for it: a data pipeline, an OpenCart extension, an MCP server for AI agents or a small Windows utility. After hours it is self-hosting and the occasional Linux kernel for an old tablet.
+I work in commerce and build tools that make life easier for me and my colleagues. Alongside that I run a number of different projects.
+
+- **Data** - collecting it, pipelines, analytics, dashboards and reports
+- **AI** - agents, assistants, bots and MCP servers that take over the routine
+- **Development** - web apps, online stores, integrations, browser extensions and desktop utilities
+- **Infrastructure** - servers, deployment, monitoring and backups
 
 📍 Lviv, Ukraine · 🌐 [lwhs.xyz](https://lwhs.xyz/)
 
